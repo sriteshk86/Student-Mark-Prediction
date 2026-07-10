@@ -61,3 +61,8 @@ Notes:
 
 - Improve report export (PDF/HTML), add authentication, and integrate persistent storage for reports.
 - Add CI to run basic linting and tests.
+
+## Contributors
+
+- [Arthur-2407](https://github.com/Arthur-2407) - Original author
+- [sriteshk86](https://github.com/sriteshk86) - Contributor
